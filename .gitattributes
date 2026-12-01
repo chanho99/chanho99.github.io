@@ -1,0 +1,7 @@
+# 줄바꿈을 LF로 통일합니다. (PC의 Git 설정과 상관없이 적용)
+* text=auto eol=lf
+
+# 이미지 등 바이너리 파일은 변환하지 않습니다.
+*.png binary
+*.jpg binary
+*.ico binary
