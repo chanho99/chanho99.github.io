@@ -3,13 +3,13 @@ import Section from './Section'
 import Reveal from './Reveal'
 import PreviewModal from './PreviewModal'
 import { GitHubIcon, ImageIcon } from './icons'
-import { projects, type Project } from '../data/projects'
+import { projects, type Project as ProjectItem } from '../data/projects'
 
-export default function Portfolio() {
-  const [previewing, setPreviewing] = useState<Project | null>(null)
+export default function Project() {
+  const [previewing, setPreviewing] = useState<ProjectItem | null>(null)
 
   return (
-    <Section id="portfolio" title="Portfolio">
+    <Section id="project" title="Project">
       <div className="cards">
         {projects.map((p, i) => (
           <Reveal key={p.title} className="card" delay={i * 120}>

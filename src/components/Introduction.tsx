@@ -24,7 +24,7 @@ export default function Introduction() {
         ))}
       </Reveal>
       <Reveal delay={300} className="hero-actions">
-        <a href="#portfolio" className="btn btn-primary">프로젝트 보기</a>
+        <a href="#project" className="btn btn-primary">프로젝트 보기</a>
         <a href="#about-me" className="btn btn-ghost">About Me</a>
       </Reveal>
     </section>

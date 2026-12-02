@@ -2,7 +2,7 @@ import Header from './components/Header'
 import Introduction from './components/Introduction'
 import AboutMe from './components/AboutMe'
 import TechStack from './components/TechStack'
-import Portfolio from './components/Portfolio'
+import Project from './components/Project'
 import BackToTop from './components/BackToTop'
 import { useSpotlight } from './hooks/useSpotlight'
 
@@ -18,7 +18,7 @@ export default function App() {
         <Introduction />
         <AboutMe />
         <TechStack />
-        <Portfolio />
+        <Project />
       </main>
       <footer className="footer">© {year} DDANO</footer>
       <BackToTop />

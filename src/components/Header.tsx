@@ -6,7 +6,7 @@ const links = [
   ['introduction', 'Introduction'],
   ['about-me', 'About Me'],
   ['tech-stack', 'Tech Stack'],
-  ['portfolio', 'Portfolio'],
+  ['project', 'Project'],
 ] as const
 
 const ids = links.map(([id]) => id)
