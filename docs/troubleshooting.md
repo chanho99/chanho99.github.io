@@ -1,4 +1,4 @@
-# 🛠️ Troubleshooting
+# 🔍 Troubleshooting
 
 개발 중 겪은 문제와 해결 과정을 기록합니다.
 
