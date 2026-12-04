@@ -1,7 +1,8 @@
 # DDANO's Portfolio
 > 프로젝트와 기술 스택을 한눈에 파악할 수 있도록 구현한 개인 포트폴리오 사이트
 
-🔗 **https://chanho99.github.io**
+<a href="https://chanho99.github.io"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-%23222222?style=for-the-badge&logo=GitHub-Pages&logoColor=white"></a>
+<br>
 
 <img src="./public/og-image.png" width="90%" alt="포트폴리오 첫 화면" />
 <br><br>
