@@ -20,7 +20,7 @@ const screenshot = (repo: string) =>
 
 export const projects: Project[] = [
   {
-    title: 'Pose Correction',
+    title: 'PostureCare',
     highlight: 'F1-score 90%+',
     description: '컴퓨터 사용자를 위한 인공지능 기반 웹캠 자세 교정 프로그램',
     period: '2024.09 - 2025.11',
@@ -41,25 +41,6 @@ export const projects: Project[] = [
     preview: screenshot('pose-correction'),
   },
   {
-    title: 'Alcohol Info Platform',
-    description: '다양한 주류 정보와 판매처를 한곳에서 찾아볼 수 있는 웹 플랫폼',
-    period: '2024.03 - 2024.06',
-    team: '4명',
-    features: [
-      '카테고리 탐색 및 검색',
-      '상세 정보와 판매처 지도',
-      '스와이프 선호도 평가 기반 랭킹',
-    ],
-    roles: [
-      'HTML, CSS, JavaScript 기반 웹 UI 구현',
-      'Django URL 라우팅 및 View 로직 구현',
-      'Django Template을 활용한 서버 사이드 렌더링 및 동적 페이지 구현',
-    ],
-    tags: ['HTML', 'CSS', 'JavaScript', 'Python', 'Django'],
-    github: 'https://github.com/chanho99/alcohol-info-platform',
-    preview: screenshot('alcohol-info-platform'),
-  },
-  {
     title: "DDANO's Portfolio",
     description: '프로젝트와 기술 스택을 한눈에 파악할 수 있도록 구현한 개인 포트폴리오 사이트',
     period: '2026.12 - 현재',
@@ -77,5 +58,24 @@ export const projects: Project[] = [
     tags: ['React', 'TypeScript', 'Vite', 'GitHub Actions'],
     github: 'https://github.com/chanho99/chanho99.github.io',
     preview: '/og-image.png',
+  },
+  {
+    title: 'Alcohol Info Platform',
+    description: '다양한 주류 정보와 판매처를 한곳에서 찾아볼 수 있는 웹 플랫폼',
+    period: '2024.03 - 2024.06',
+    team: '4명',
+    features: [
+      '카테고리 탐색 및 검색',
+      '상세 정보와 판매처 지도',
+      '스와이프 선호도 평가 기반 랭킹',
+    ],
+    roles: [
+      'HTML, CSS, JavaScript 기반 웹 UI 구현',
+      'Django URL 라우팅 및 View 로직 구현',
+      'Django Template을 활용한 서버 사이드 렌더링 및 동적 페이지 구현',
+    ],
+    tags: ['HTML', 'CSS', 'JavaScript', 'Python', 'Django'],
+    github: 'https://github.com/chanho99/alcohol-info-platform',
+    preview: screenshot('alcohol-info-platform'),
   },
 ]
