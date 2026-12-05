@@ -4,7 +4,7 @@
 <a href="https://chanho99.github.io"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-%23222222?style=for-the-badge&logo=GitHub-Pages&logoColor=white"></a>
 <br>
 
-<img src="./public/og-image.png" width="90%" alt="포트폴리오 첫 화면" />
+<img src="./docs/images/preview.png" width="90%" alt="포트폴리오 첫 화면" />
 <br><br>
 
 ## 📅 Project Information
